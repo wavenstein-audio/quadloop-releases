@@ -1,6 +1,6 @@
 # QuadLoop privacy policy
 
-Version 2, 12 November 2026
+Version 3, 15 December 2026
 
 QuadLoop is made by Wavenstein, a sole proprietorship registered with the Dutch
 Chamber of Commerce (KvK) under number 42170664, the Netherlands. This policy
@@ -31,7 +31,9 @@ plug-in. Deleting QuadLoop, or the project, deletes them.
 
 ## Network connections
 
-- **On iPad**, QuadLoop makes no connections over the internet.
+- **On iPad**, QuadLoop makes no connections over the internet of its own.
+  The trial and the unlock are bought through Apple's App Store (see Buying on
+  iPad below).
 - **On macOS and Windows**, QuadLoop asks GitHub once a day whether a newer
   version has been published, so it can tell you. The request carries nothing
   about you or your use of QuadLoop, but like any visit to a website it reaches
@@ -53,6 +55,23 @@ plug-in. Deleting QuadLoop, or the project, deletes them.
   with them. Nothing else is sent, and none of it leaves your network. On iPad
   and on macOS 15 and later, the system asks you first whether QuadLoop may use
   the local network.
+
+## Buying on iPad
+
+On iPad, the seven-day trial and the unlock are in-app purchases from Apple's
+App Store. Apple handles the purchase and the payment, and tells QuadLoop on
+your iPad only what you own. We receive no name, email address or payment
+details: Apple's sales reports tell us how many were bought and in which
+countries, not by whom. Apple's own privacy policy describes what Apple
+collects.
+
+## Crash reports on iPad
+
+If you have switched on sharing with app developers in your iPad's settings
+(Privacy & Security, Analytics & Improvements), Apple shares crash reports and
+statistics about how QuadLoop is used with us, with nothing that identifies
+you. We use them only to fix and improve QuadLoop. Switch the sharing off there
+at any time.
 
 ## Beta testing through TestFlight
 
